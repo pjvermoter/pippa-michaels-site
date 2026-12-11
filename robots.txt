@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://pippamichaels.com/sitemap.xml
