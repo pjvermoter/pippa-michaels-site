@@ -11,32 +11,18 @@
     },
     "items": [
         {
-            "id": "https://pippamichaels.com/fun-stuff/bonus-story/",
-            "url": "https://pippamichaels.com/fun-stuff/bonus-story/",
-            "title": "Bonus story",
-            "summary": "blah blah",
-            "content_html": "\n  <p>\n    blah blah\n  </p>",
-            "author": {
-                "name": "Pippa Michaels"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-11T01:48:53+02:00",
-            "date_modified": "2026-12-11T01:48:53+02:00"
-        },
-        {
             "id": "https://pippamichaels.com/fun-stuff/coming-soon/",
             "url": "https://pippamichaels.com/fun-stuff/coming-soon/",
             "title": "Coming soon!",
-            "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&hellip;",
-            "content_html": "\n  <p>\n    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\n  </p>",
+            "summary": "testing one, two, three!",
+            "content_html": "\n  <p>\n    testing one, two, three!\n  </p>",
             "author": {
                 "name": "Pippa Michaels"
             },
             "tags": [
             ],
             "date_published": "2026-12-11T01:09:21+02:00",
-            "date_modified": "2026-12-11T01:09:21+02:00"
+            "date_modified": "2026-12-12T01:52:18+02:00"
         }
     ]
 }

@@ -3,35 +3,12 @@
     <title>Pippa Michaels</title>
     <link href="https://pippamichaels.com/feed.xml" rel="self" />
     <link href="https://pippamichaels.com" />
-    <updated>2026-12-11T01:48:53+02:00</updated>
+    <updated>2026-12-12T01:52:18+02:00</updated>
     <author>
         <name>Pippa Michaels</name>
     </author>
     <id>https://pippamichaels.com</id>
 
-    <entry>
-        <title>Bonus story</title>
-        <author>
-            <name>Pippa Michaels</name>
-        </author>
-        <link href="https://pippamichaels.com/fun-stuff/bonus-story/"/>
-        <id>https://pippamichaels.com/fun-stuff/bonus-story/</id>
-
-        <updated>2026-12-11T01:48:53+02:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    blah blah
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                
-  <p>
-    blah blah
-  </p>
-            ]]>
-        </content>
-    </entry>
     <entry>
         <title>Coming soon!</title>
         <author>
@@ -43,14 +20,14 @@
         <updated>2026-12-11T01:09:21+02:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&hellip;
+                    testing one, two, three!
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                 
   <p>
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    testing one, two, three!
   </p>
             ]]>
         </content>
