@@ -15,15 +15,15 @@
   });</script><script>document.querySelectorAll('h1, h2').forEach(el => {
     if (el.textContent.trim() === 'Insights and Updates') {
       el.textContent = 'Fun Stuff';
-      const mainArea = document.querySelector('main');
-      if (mainArea && !document.getElementById('pippa-fun-intro')) {
+      const heroBox = el.closest('.hero') || el.parentElement;
+      if (heroBox && !document.getElementById('pippa-fun-intro')) {
         const intro = document.createElement('p');
         intro.id = 'pippa-fun-intro';
         intro.textContent = "Welcome to the locker room: home of bonus scenes, character intros, playlists, and Pippa's caffeine-fueled hockey ramblings.";
         intro.style.maxWidth = 'var(--entry-width, 66ch)';
         intro.style.margin = '0 auto 2rem auto';
         intro.style.padding = '0 1.5rem';
-        mainArea.prepend(intro);
+        heroBox.insertAdjacentElement('afterend', intro);
       }
     }
   });</script></body></html>
